@@ -1,5 +1,10 @@
 # BOFs
 
+# RPC Servers Enumeration
+Enumerates all RPC servers listening on the local host by querying the endpoint mapper. Lists interface UUIDs, versions, object UUIDs, and binding strings for all registered RPC endpoints.
+
+Usage: Load `rpcservers.o` as a BOF in Beacon
+
 # Netman Service Trigger
 - https://itm4n.github.io/windows-server-netman-dll-hijacking/
 
